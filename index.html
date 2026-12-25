@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0D0907">
+<title>كباب قالوش سمنود — منذ عام ١٩٥٤</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Aref+Ruqaa:wght@700&family=Cairo:wght@400;600;700;800;900&family=Reem+Kufi:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<nav id="topNav">
+ <div class="wrap">
+  <a class="brand" href="#home">
+   <span class="logo" id="lg"></span>
+   <span class="brand-text">
+    <span id="nm">كباب قالوش سمنود</span>
+    <small class="brand-since">منذ عام ١٩٥٤</small>
+   </span>
+  </a>
+  <div class="links" id="navLinks">
+   <a href="#home">الرئيسية</a>
+   <a href="#featured">أشهر الأطباق</a>
+   <a href="#menu">المنيو</a>
+   <a href="#catering">العزومات</a>
+   <a href="#about">قصتنا</a>
+   <a href="#contact">تواصل معنا</a>
+  </div>
+  <div class="nav-actions">
+   <button class="ib" id="th" type="button" aria-label="تبديل المظهر"></button>
+   <button class="ib" id="cb" type="button" aria-label="سلة الطلبات">
+    <svg viewBox="0 0 24 24"><path d="M7 18a2 2 0 100 4 2 2 0 000-4zm10 0a2 2 0 100 4 2 2 0 000-4zM1 2v2h2l3.6 7.6-1.4 2.4A2 2 0 007 17h12v-2H7.4l1.1-2h7.5a2 2 0 001.7-1l3.6-6.5A1 1 0 0020 4H5.2l-.9-2z"/></svg>
+    <span id="cnt">0</span>
+   </button>
+   <button class="ib menu-btn" id="mb" type="button" aria-label="القائمة" aria-expanded="false">
+    <svg viewBox="0 0 24 24"><path d="M3 6h18v2H3V6zm0 5h18v2H3v-2zm0 5h18v2H3v-2z"/></svg>
+   </button>
+  </div>
+ </div>
+ <div class="mobile-nav" id="mobileNav">
+  <a href="#home">الرئيسية</a>
+  <a href="#featured">أشهر الأطباق</a>
+  <a href="#menu">المنيو</a>
+  <a href="#catering">طلبات العزومات</a>
+  <a href="#about">قصتنا منذ ١٩٥٤</a>
+  <a href="#contact">تواصل معنا</a>
+ </div>
+</nav>
+
+<header class="hero" id="home">
+ <div class="hero-embers" aria-hidden="true">
+  <span></span><span></span><span></span><span></span><span></span><span></span>
+ </div>
+ <div class="wrap hero-grid">
+  <div class="hero-copy">
+   <div class="heritage-pill">
+    <span class="dot"></span>
+    <span>أصالة الشوي على الفحم منذ ١٩٥٤ • سمنود</span>
+   </div>
+   <h1 id="h1">كباب قالوش سمنود</h1>
+   <div class="tagline">طعم الفحم.. حكاية عمرها أكثر من ٧٠ عاماً</div>
+   <h2>أجمد مشويات بلدي.. بتتبيلة قالوش الأصلية</h2>
+   <p class="hero-desc">مشويات مصرية على أصولها، لحوم بلدي وفراخ طازجة تتشوى على جمر الفحم البلدي وتوصلك سخنة في ثواني. اختار أصنافك وحدد الوزن وابعت أوردرك فورًا.</p>
+   <div class="hero-cta">
+    <a class="btn ember" href="#menu">استكشف المنيو الكامل</a>
+    <a class="btn brass" href="#featured">أشهر أطباق الفحم</a>
+   </div>
+   <div class="hero-stats">
+    <div class="stat"><b>١٩٥٤</b><span>تراث وخبرة في الشوي</span></div>
+    <div class="stat"><b>١٠٠٪ فحم</b><span>شوي بلدي على الجمر</span></div>
+    <div class="stat"><b>لحوم طازجة</b><span>تجهيز يومي مضمون</span></div>
+    <div class="stat"><b>١٣ قسم</b><span>مشويات، طواجن وحمام</span></div>
+   </div>
+  </div>
+  <div class="hero-visual">
+   <div class="medallion">
+    <div class="medallion-ring"></div>
+    <img class="hero-logo" src="images/logo.webp" alt="شعار كباب قالوش سمنود منذ ١٩٥٤" width="400" height="400">
+   </div>
+   <div class="medallion-badge">محمود قالوش • سمنود ١٩٥٤</div>
+  </div>
+ </div>
+</header>
+
+<main class="wrap">
+
+ <section id="featured" class="fade">
+  <div class="sec-head">
+   <div>
+    <span class="kicker">اختيارات الشيف</span>
+    <h3 class="t">أشهر أطباق الفحم</h3>
+   </div>
+   <p class="sec-sub">أصنافنا الأكثر طلبًا على منقل الفحم — جاهزة للإضافة السريعة أو اختيار الوزن.</p>
+  </div>
+  <div class="feat-grid" id="fg"></div>
+ </section>
+
+ <section id="offers" class="fade" hidden>
+  <div class="sec-head">
+   <div>
+    <span class="kicker">عروض اليوم</span>
+    <h3 class="t">العروض</h3>
+   </div>
+  </div>
+  <div class="grid" id="ofg"></div>
+ </section>
+
+ <section id="menu">
+  <div class="sec-head">
+   <div>
+    <span class="kicker">القائمة الكاملة</span>
+    <h3 class="t">منيو كباب قالوش</h3>
+   </div>
+   <div class="menu-count" id="mc"></div>
+  </div>
+
+  <div class="menu-toolbar">
+   <div class="search-wrap">
+    <svg class="search-ic" viewBox="0 0 24 24"><path d="M15.5 14h-.79l-.28-.27A6.47 6.47 0 0016 9.5 6.5 6.5 0 109.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"/></svg>
+    <input id="q" type="search" placeholder="ابحث عن كباب، كفتة، طرب، حمام، طاجن...">
+    <button id="qClear" type="button" aria-label="مسح البحث" hidden>×</button>
+   </div>
+  </div>
+
+  <div class="tabs" id="tabs" role="tablist" aria-label="أقسام المنيو"></div>
+  <div class="grid" id="pg"></div>
+ </section>
+
+ <section id="catering" class="fade">
+  <div class="catering-banner">
+   <div class="catering-copy">
+    <span class="kicker">العزومات والمناسبات</span>
+    <h3>طلبات خاصة وولائم على الفحم</h3>
+    <p>من ورقة اللحمة وبرام الشعرية لحد الفخدة المندي والديك الرومي والبط المحشي بالحجز المسبق — بنجهزلك عزومتك بأعلى جودة وطعم أصلي يشرّفك.</p>
+    <div class="catering-actions">
+     <button class="btn ember" id="goSpecial" type="button">عرض الطلبات الخاصة</button>
+     <a class="btn brass" id="cateringWa" target="_blank" rel="noopener">استفسار وحجز عبر واتساب</a>
+    </div>
+   </div>
+   <div class="catering-media">
+    <img src="images/cat-special.webp" alt="ولائم وطلبات خاصة من كباب قالوش" loading="lazy">
+   </div>
+  </div>
+ </section>
+
+ <section id="about" class="fade about">
+  <div class="about-grid">
+   <div class="about-copy">
+    <span class="kicker">تراث منذ ١٩٥٤</span>
+    <h3 class="t">حكاية كباب قالوش</h3>
+    <p id="ab"></p>
+    <div class="about-meta">
+     <div class="meta-card">
+      <b>العنوان</b>
+      <span id="abAddr">سمنود - شارع سعد زغلول</span>
+     </div>
+     <div class="meta-card">
+      <b>الخط الساخن والطلبات</b>
+      <div class="meta-phones" id="abPhones"></div>
+     </div>
+    </div>
+   </div>
+   <div class="about-media">
+    <img src="images/about-grill.webp" alt="شوي على الفحم البلدي في كباب قالوش" loading="lazy">
+    <div class="about-stamp">خبرة منذ ١٩٥٤</div>
+   </div>
+  </div>
+ </section>
+
+</main>
+
+<footer id="contact">
+ <div class="wrap footer-grid">
+  <div>
+   <div class="brand">
+    <span class="logo" id="lg2"></span>
+    <span class="brand-text">
+     <span id="nm2">كباب قالوش سمنود</span>
+     <small class="brand-since">منذ عام ١٩٥٤</small>
+    </span>
+   </div>
+   <p class="footer-tag">أجمد مشويات بلدي على الفحم.. بطعم وتتبيلة تورثناها منذ ١٩٥٤.</p>
+  </div>
+  <div>
+   <h4>تواصل معنا</h4>
+   <div id="fc"></div>
+  </div>
+  <div>
+   <h4>العنوان ومواعيد العمل</h4>
+   <div id="fa"></div>
+  </div>
+ </div>
+ <div class="copy" id="cp"></div>
+ <div class="dev-credit" dir="ltr">Eng ; MOHAMED SALAMA</div>
+</footer>
+
+<div id="bar">
+ <span class="bar-label">عرض السلة</span>
+ <span class="bar-meta"><span id="bi"></span> · <span id="bt"></span></span>
+</div>
+
+<div id="fab"><button id="fm" type="button" aria-label="التواصل"></button></div>
+
+<div class="ov" id="cartOv">
+ <div class="sheet">
+  <div class="sheet-head">
+   <h3>سلة الطلبات</h3>
+   <button class="sheet-x" type="button" data-close aria-label="إغلاق">×</button>
+  </div>
+  <div id="ci"></div>
+  <div class="tot"><span>الإجمالي</span><span id="ct"></span></div>
+  <button class="btn ember cb" id="chk" type="button">إتمام الطلب</button>
+  <button class="cb ghost-btn" type="button" data-close>متابعة التصفح</button>
+ </div>
+</div>
+
+<div class="ov" id="chkOv">
+ <div class="sheet">
+  <div class="sheet-head">
+   <h3>إزاي تحب تتواصل معانا؟</h3>
+   <button class="sheet-x" type="button" data-close aria-label="إغلاق">×</button>
+  </div>
+  <input id="fn" placeholder="الاسم بالكامل">
+  <input id="fp" type="tel" placeholder="رقم الهاتف">
+  <input id="fd" placeholder="العنوان بالتفصيل (سمنود / المنطقة)">
+  <textarea id="fo" rows="2" placeholder="ملاحظات على التسوية أو الطلب (اختياري)"></textarea>
+  <button class="cb wa" id="bw" type="button"></button>
+  <button class="cb ms" id="bm" type="button"></button>
+  <p class="chk-note">الطلب لا يُعتبر مؤكدًا إلا بعد إرسالك الرسالة وتأكيد المطعم.</p>
+  <button class="cb ghost-btn" type="button" data-close>رجوع</button>
+ </div>
+</div>
+
+<div id="tg"></div>
+
+<script src="js/config.js"></script>
+<script src="js/data.js"></script>
+<script src="js/images.js"></script>
+<script src="js/app.js"></script>
+<script src="js/fab.js"></script>
+</body>
+</html>
