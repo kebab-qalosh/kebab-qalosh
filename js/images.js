@@ -31,6 +31,7 @@ const DISH_IMAGES={
  "كباب سجق":"images/كباب سجق.webp",
  "كباب نيفا":"images/نيفا.webp",
  "رغيف حواوشي فحم":"images/حواوشي فحم.webp",
+ "كبدة":"images/kebda.webp",
 
  /* ===== الفراخ ===== */
  "كفته فراخ":"images/كفتة فراخ.webp",
